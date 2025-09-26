@@ -1,0 +1,11 @@
+{
+  "slug": "grammar-commas",
+  "title": "Grammar: Commas & Clauses",
+  "summary": "Comma rules and clause types",
+  "script": "Avoid comma splices by using conjunctions or a semicolon.",
+  "preQuiz": [
+    { "id": "v2", "question": "What is a comma splice?", "answers": ["correct sentence","faulty join","vocabulary","article"], "correctIndex": 1 }
+  ]
+}
+
+

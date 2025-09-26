@@ -1,0 +1,123 @@
+{
+    "slug": "functions-graphs",
+    "title": "Functions & Graphs",
+    "summary": "Understand the concept of functions, how to graph linear and quadratic functions, and apply transformations to their graphs.",
+    "sections": [
+      {
+        "sectionTitle": "Introduction to Functions",
+        "script": "Hello, everyone! Today, we’re starting with functions, which are like machines that take an input, do something to it, and give you an output. Imagine a vending machine: you put in a number (like x), and it spits out another number (like y) based on a rule. That rule is the function. In math, we write it as y = f(x), where x is the input, and y is the output. For example, in f(x) = 2x + 3, if you input x = 1, the output is y = 2(1) + 3 = 5. Easy, right?\n\nFunctions have a key rule: for every input, there’s exactly one output. That’s why when you graph a function, it passes the vertical line test—if a vertical line touches the graph more than once, it’s not a function. Let’s try another example: f(x) = x^2. If x = 2, then y = 2^2 = 4. If x = -2, y = (-2)^2 = 4. One input, one output, even if different inputs give the same output.\n\nNow, let’s talk about domain and range. The domain is all possible x-values you can plug in. For f(x) = 2x + 3, the domain is all real numbers because you can use any x. The range is all possible y-values. For f(x) = x^2, the range is y ≥ 0 because squaring any number gives a non-negative result. Let’s try a trickier one: f(x) = 1/(x-1). Here, x can’t be 1 because it makes the denominator zero, so the domain is all x except x=1.\n\nFor those finding this tough, think of a function as a recipe. You put in ingredients (x), follow the steps (the function rule), and get a dish (y). If you’re confused, write down a few x-values, calculate y, and see the pattern. For example, for f(x) = 3x - 2, try x = 0: y = -2. Try x = 1: y = 1. Try x = 2: y = 4. See how it works? Practice this, and don’t worry if it takes time—you’ll get there!",
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "If f(x) = 3x + 1, what is f(2)?",
+            "answers": ["7", "6", "8", "4"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q2",
+            "question": "Which of these is NOT a function?",
+            "answers": ["y = x^2", "y = 2x + 1", "x = y^2", "y = 3"],
+            "correctIndex": 2
+          },
+          {
+            "id": "q3",
+            "question": "What is the domain of f(x) = 1/(x+2)?",
+            "answers": ["All real numbers", "x ≠ -2", "x ≠ 2", "x > 0"],
+            "correctIndex": 1
+          },
+          {
+            "id": "q4",
+            "question": "For f(x) = x^2 - 4, what is f(-3)?",
+            "answers": ["5", "13", "-13", "1"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q5",
+            "question": "What is the range of f(x) = 2x + 5?",
+            "answers": ["y ≥ 5", "y ≥ 0", "All real numbers", "y ≤ 5"],
+            "correctIndex": 2
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Graphing Linear Functions",
+        "script": "Great job on understanding functions! Now, let’s learn how to graph linear functions, which are functions like f(x) = mx + b. These make straight lines on a graph. The ‘m’ is the slope—how steep the line is—and ‘b’ is the y-intercept, where the line crosses the y-axis. Slope is like a hill: positive slopes go up, negative slopes go down, zero slopes are flat, and undefined slopes are vertical.\n\nLet’s graph f(x) = 2x + 3. First, find the y-intercept: when x = 0, y = 3, so plot (0, 3). Now, the slope is 2, which means ‘rise 2, run 1.’ From (0, 3), go up 2 and right 1 to (1, 5). Connect the dots—straight line! Let’s try another: f(x) = -x + 4. Y-intercept: (0, 4). Slope is -1, so go down 1, right 1 to (1, 3). Draw the line.\n\nWhat if the equation isn’t in y = mx + b form? Like 2x + 3y = 6. Solve for y: 3y = -2x + 6 → y = (-2/3)x + 2. Y-intercept: (0, 2). Slope: -2/3, so down 2, right 3. Plot another point to confirm. Or, find intercepts: x=0 → 3y=6 → y=2 (0,2). y=0 → 2x=6 → x=3 (3,0). Connect!\n\nFor those struggling, here’s a tip: Always plot at least two points and check a third. If the slope confuses you, think ‘rise over run.’ Practice with f(x) = x. At x=0, y=0 (0,0). At x=1, y=1 (1,1). Straight line through the origin. If you’re stuck, sketch the graph on paper, and try small x-values to see the pattern. Keep practicing, and you’ll see these lines in your sleep!",
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "What is the slope of the line y = 3x - 2?",
+            "answers": ["3", "-3", "2", "-2"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q2",
+            "question": "What is the y-intercept of y = -2x + 5?",
+            "answers": ["5", "-5", "2", "-2"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q3",
+            "question": "Which point lies on the line y = x + 4?",
+            "answers": ["(0, 4)", "(1, 4)", "(0, 0)", "(4, 0)"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q4",
+            "question": "What is the slope of the line 4x + 2y = 8?",
+            "answers": ["-2", "2", "-4", "4"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q5",
+            "question": "Which line has a slope of 0?",
+            "answers": ["y = 3", "x = 3", "y = x", "y = -x"],
+            "correctIndex": 0
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Quadratic Functions and Transformations",
+        "script": "Awesome work on linear functions! Now, let’s explore quadratic functions, which make parabolas—those U-shaped curves. A quadratic function looks like f(x) = ax^2 + bx + c. The ‘a’ controls the parabola’s direction and width: if a is positive, it opens up; if negative, down. The ‘c’ is the y-intercept, and the vertex is the highest or lowest point.\n\nLet’s graph f(x) = x^2. At x=0, y=0 (y-intercept). Try x=1: y=1. x=-1: y=1. x=2: y=4. Plot: (0,0), (1,1), (-1,1), (2,4), (-2,4). It’s a U-shape, symmetric about the y-axis. The vertex is (0,0). Now, for f(x) = x^2 + 3, every point shifts up by 3. So (0,0) becomes (0,3). Try it: x=1, y=1+3=4. Vertex is now (0,3).\n\nTransformations are key. Adding a constant outside, like f(x) = x^2 + k, shifts the graph up by k. Subtracting, down. For f(x) = (x-h)^2, shift right by h; if (x+h)^2, left by h. If a in f(x) = ax^2 is small (like 0.5), the parabola widens; if large (like 2), it narrows. Example: f(x) = 2(x-1)^2 + 3. Vertex is (1,3), opens up, narrower than x^2. Plot x=1: y=3. x=2: y=2(1)^2+3=5.\n\nFor vertex form, f(x) = a(x-h)^2 + k, vertex is (h,k). For standard form, f(x) = ax^2 + bx + c, vertex x-coordinate is -b/(2a). Example: f(x) = x^2 - 4x + 3. Vertex: x = -(-4)/(2*1) = 2. Then y = 2^2 - 4*2 + 3 = 4-8+3 = -1. Vertex: (2,-1). Find intercepts: x=0, y=3. Factor: (x-1)(x-3)=0, so x=1,3.\n\nIf this feels hard, plot points slowly. Start with x^2, then adjust for shifts or stretches. Use a table for x and y values. Everyone can learn this with practice—just take it one parabola at a time!",
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "What is the vertex of f(x) = (x-2)^2 + 1?",
+            "answers": ["(2,1)", "(-2,1)", "(2,-1)", "(1,2)"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q2",
+            "question": "How does y = x^2 - 4 differ from y = x^2?",
+            "answers": ["Shift up 4", "Shift down 4", "Shift left 4", "Shift right 4"],
+            "correctIndex": 1
+          },
+          {
+            "id": "q3",
+            "question": "What is the y-intercept of f(x) = 2x^2 + 5?",
+            "answers": ["5", "2", "0", "-5"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q4",
+            "question": "What is the vertex x-coordinate of f(x) = x^2 + 6x + 8?",
+            "answers": ["-3", "3", "-6", "6"],
+            "correctIndex": 0
+          },
+          {
+            "id": "q5",
+            "question": "If f(x) = -x^2 opens downward, what is true about f(x) = 3x^2?",
+            "answers": ["Opens downward", "Opens upward", "Flat line", "No vertex"],
+            "correctIndex": 1
+          }
+        ]
+      }
+    ],
+    "preQuiz": [
+      {
+        "id": "q2",
+        "question": "How does y = x^2 + 3 differ from y = x^2?",
+        "answers": ["shift up by 3", "shift right by 3", "shift left by 3", "no change"],
+        "correctIndex": 0
+      }
+    ]
+  }

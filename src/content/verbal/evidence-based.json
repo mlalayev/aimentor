@@ -1,0 +1,11 @@
+{
+  "slug": "evidence-based",
+  "title": "Evidence-Based Questions",
+  "summary": "Choose the citation that best supports the answer",
+  "script": "After answering the question, select the sentence that justifies it.",
+  "preQuiz": [
+    { "id": "v1", "question": "What do you look for in main-idea questions?", "answers": ["longest answer","core message","detail","author bio"], "correctIndex": 1 }
+  ]
+}
+
+

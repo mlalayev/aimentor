@@ -1,0 +1,123 @@
+{
+  "slug": "ratios-percents",
+  "title": "Ratios & Percents",
+  "summary": "Master ratios, proportions, unit rates, and percent changes with real-world examples and step-by-step problem-solving techniques.",
+  "sections": [
+    {
+      "sectionTitle": "Understanding Ratios and Proportions",
+      "script": "Hello, students! Let's start with ratios, which are a way to compare two quantities of the same kind. A ratio can be written as 3:2, or as a fraction 3/2, or even '3 to 2'. It shows how many times one thing is as much as another. For example, if there are 3 apples and 2 oranges, the ratio of apples to oranges is 3:2. Ratios can be part-to-part, like boys to girls in a class, or part-to-whole, like the fraction of boys in the class.\n\nProportions come in when two ratios are equal. If ratio A/B = C/D, that's a proportion, and you can cross-multiply to solve: AD = BC. This is super useful for word problems, like scaling recipes or maps. Let's solve one together: Suppose a recipe for 4 people needs 2 cups of flour. How much for 6 people? Set up 2/4 = x/6. Cross-multiply: 26 = 4x → 12 = 4x → x=3 cups. See? It's like finding the equivalent ratio.\n\nAnother example: If 5 miles take 2 hours, how far in 5 hours? 5/2 = x/5. Cross: 55=2x → 25=2x → x=12.5 miles. For those who find this tricky, think of it as unit rate first—miles per hour. Here, 5/2 = 2.5 mph, then 2.55=12.5. Always simplify ratios by dividing by common factors, like 4:8 simplifies to 1:2.\n\nWord problems often hide ratios in stories, like mixtures or speeds. If a car travels 100 km in 2 hours, ratio of distance to time is 100:2 or 50:1. Practice by drawing tables: one column for parts, total them up. If the ratio of boys to girls is 3:4 and total 35 kids, let boys=3k, girls=4k, 7k=35, k=5, boys=15, girls=20. Take your time, write steps, and check by adding back. You've got this—even if it feels slow at first!",
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "The ratio of cats to dogs in a shelter is 2:3. If there are 10 cats, how many dogs?",
+          "answers": ["12", "15", "20", "6"],
+          "correctIndex": "1"
+        },
+        {
+          "id": "q2",
+          "question": "Solve the proportion: 4/6 = x/9.",
+          "answers": ["6", "5", "7", "4"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q3",
+          "question": "A map scale is 1:50000. If a road is 4 cm on the map, what's the real length in km?",
+          "answers": ["2", "20", "200", "0.2"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q4",
+          "question": "Ratio of ages of A to B is 5:7. If A is 25, how old is B?",
+          "answers": ["35", "40", "30", "45"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q5",
+          "question": "If 3 painters finish a job in 8 days, how many days for 4 painters?",
+          "answers": ["6", "5", "10", "4"],
+          "correctIndex": "0"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Unit Rates and Percents",
+      "script": "Now, let's talk unit rates and percents. A unit rate is a ratio with one quantity as 1, like price per item or speed per hour. For example, if 5 apples cost $10, unit price is $10/5 = $2 per apple. To find it, divide total by the other quantity. Percents are ratios out of 100, so 25% means 25/100 or 0.25. To find percent of a number, multiply: 20% of 50 is 0.250=10.\n\nConverting: Fraction to percent, multiply by 100. 1/4 = 0.25100=25%. Decimal to percent, move decimal two places right: 0.06=6%. For word problems: If a shirt costs $40 and is 25% off, discount=0.2540=$10, sale price=$30. Or, sale price is 75% of original: 0.7540=30.\n\nExample: A car goes 300 miles on 10 gallons. Unit rate: 300/10=30 mpg. If gas costs $3 per gallon, cost per mile=3/30=$0.10. For percents in rates: If sales tax is 8%, total cost= price + 0.08price=1.08price. Always check units match.\n\nIf you're struggling, use a calculator for multiplication, but understand the steps. Practice: 40% of 150? 0.4150=60. Or, what percent is 30 of 200? (30/200)*100=15%. Draw pies or bars to visualize. For unit rates in tables, like speeds, divide distance by time. Keep practicing these basics, and they'll click!",
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "If 12 books cost $96, what is the unit price per book?",
+          "answers": ["$8", "$6", "$12", "$4"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q2",
+          "question": "What is 15% of 200?",
+          "answers": ["30", "20", "40", "25"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q3",
+          "question": "Convert 3/5 to a percent.",
+          "answers": ["60%", "50%", "70%", "40%"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q4",
+          "question": "A recipe uses 2 cups sugar for 4 servings. Sugar per serving?",
+          "answers": ["0.5 cups", "1 cup", "2 cups", "0.25 cups"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q5",
+          "question": "If speed is 240 km in 3 hours, unit rate?",
+          "answers": ["80 km/h", "60 km/h", "100 km/h", "70 km/h"],
+          "correctIndex": "0"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Percent Increase and Decrease",
+      "script": "Finally, percent change: increase or decrease. Formula: ((new - old)/old) * 100%. Positive for increase, negative for decrease. Example: Price from $100 to $120. Change=20, (20/100)100=20% increase. From $120 to $100: (-20/120)100≈-16.67% decrease. Note: Percent decrease is based on original, so not symmetric.\n\nFor successive changes: Multiply factors. 10% increase then 10% decrease: 1.1 * 0.9 = 0.99, net 1% decrease. Example: Salary $5000, 20% raise: 50001.2=6000. Then 15% cut: 60000.85=5100, net increase (100/5000)*100=2%.\n\nDiscounts: After 20% off, price 80% of original. So, if sale $80, original=80/0.8=100. Reverse for increases: If after 25% increase it's $125, original=125/1.25=100.\n\nWord problems: Population from 1000 to 1200: (200/1000)*100=20% increase. For mixtures, like alloys: If 40% zinc in oil, but focus on basics. If stuck, calculate change first, then divide by original, multiply 100. Use decimals for ease: 20% =0.2. Practice reverse: 'What was original?' Divide sale by (1 - discount rate). Everyone gets it with repetition—try small numbers first!",
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "Price increases from 50 to 60 AZN. Percent increase?",
+          "answers": ["20%", "10%", "15%", "25%"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q2",
+          "question": "After 30% decrease, price is 70 AZN. Original?",
+          "answers": ["100", "90", "80", "110"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q3",
+          "question": "Sales: 10% increase then 10% decrease on 100. Final?",
+          "answers": ["99", "100", "90", "110"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q4",
+          "question": "Population decreases 25% to 300. Original?",
+          "answers": ["400", "375", "350", "450"],
+          "correctIndex": "0"
+        },
+        {
+          "id": "q5",
+          "question": "Item marked up 50% from cost 40 AZN. Selling price?",
+          "answers": ["60", "50", "70", "55"],
+          "correctIndex": "0"
+        }
+      ]
+    }
+  ],
+  "preQuiz": [
+    {
+      "id": "q3",
+      "question": "After a 20% discount, the price is 80 AZN. Original price?",
+      "answers": ["64", "96", "100", "120"],
+      "correctIndex": 2
+    }
+  ]
+}

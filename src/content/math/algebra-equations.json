@@ -1,0 +1,123 @@
+{
+  "slug": "algebra-equations",
+  "title": "Algebra: Equations & Inequalities",
+  "summary": "Learn to solve linear equations, inequalities, and systems of equations with clear and efficient methods.",
+  "sections": [
+    {
+      "sectionTitle": "Linear Equations",
+      "script": "Hello, students! Today, we're diving into linear equations, which are the building blocks of algebra. A linear equation is basically an equation where the variable, usually x, is raised to the first power, and it looks something like ax + b = c, where a, b, and c are numbers, and a isn't zero. The goal is to find the value of x that makes the equation true. To solve it, we need to isolate x all by itself on one side of the equation. Remember, whatever you do to one side, you must do to the other to keep things balanced—it's like a seesaw!\n\nLet's start with the basic steps. First, if there are any parentheses, distribute what's outside them. Then, combine like terms on each side. Next, add or subtract terms to move everything except the x term to the other side. Finally, divide or multiply to solve for x. And don't forget to check your answer by plugging it back in!\n\nFor example, let's solve 2x + 5 = 15 together, step by step. This is a simple one, but we'll go slow so everyone understands. Start with the equation: 2x + 5 = 15. To isolate the 2x, I need to get rid of the +5 on the left side. So, I'll subtract 5 from both sides. Left side: 2x + 5 - 5 = 2x. Right side: 15 - 5 = 10. Now we have 2x = 10. Next, to solve for x, divide both sides by 2. Left: 2x / 2 = x. Right: 10 / 2 = 5. So, x = 5. Let's check: Plug x=5 back in: 2*(5) + 5 = 10 + 5 = 15, which matches the right side. Perfect!\n\nWhat if there's a negative? Let's try -3x - 4 = 8. First, add 4 to both sides: -3x - 4 + 4 = 8 + 4, so -3x = 12. Now, divide by -3, and remember dividing by negative doesn't change anything here since it's an equation: x = 12 / -3 = -4. Check: -3*(-4) - 4 = 12 - 4 = 8. Good!\n\nSometimes equations have fractions or decimals, but the steps are the same. If you see fractions, multiply both sides by the denominator to clear them. For instance, (1/2)x + 3 = 7. Multiply everything by 2: 2*(1/2)x + 23 = 27 → x + 6 = 14. Then subtract 6: x = 8. Easy, right? Practice these steps, and if you're stuck, think about undoing operations in reverse: addition undoes subtraction, multiplication undoes division.\n\nOne more thing for those who might be struggling: If the equation has variables on both sides, like 4x + 2 = 2x + 8, first subtract 2x from both sides: 4x - 2x + 2 = 8 → 2x + 2 = 8. Then subtract 2: 2x = 6. Divide by 2: x=3. Check: 43 + 2 = 12+2=14, 23 +8=6+8=14. It works! Take your time, write each step down, and you'll get it.",
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "Solve 5x - 7 = 3 for x.",
+          "answers": ["2", "1", "-1", "0"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q2",
+          "question": "What is the value of x in 2x + 9 = 1?",
+          "answers": ["4", "-4", "5", "-5"],
+          "correctIndex": 1
+        },
+        {
+          "id": "q3",
+          "question": "Solve 3(x + 2) = 12 for x.",
+          "answers": ["2", "3", "4", "6"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q4",
+          "question": "If 4x = 20, what is x?",
+          "answers": ["4", "5", "6", "8"],
+          "correctIndex": 1
+        },
+        {
+          "id": "q5",
+          "question": "Solve -x + 8 = 5 for x.",
+          "answers": ["3", "-3", "2", "-2"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Inequalities",
+      "script": "Alright, class, now that we've mastered equations, let's move on to inequalities. These are like equations but instead of equals, we have signs like less than <, greater than >, less than or equal to ≤, or greater than or equal to ≥. They tell us about ranges of values that make the statement true, not just one value. Solving them is almost the same as equations, but there's one big rule: If you multiply or divide both sides by a negative number, you must flip the inequality sign! Why? Because negatives reverse the order—think about -3 < -1, but if you multiply by -1, it becomes 3 > 1.\n\nLet's break it down step by step. Start just like equations: Add or subtract to isolate the variable term, then multiply or divide. But watch for that negative flip. Also, solutions are often intervals, like x > 2, which means all numbers bigger than 2.\n\nExample time: Solve 3x + 5 < 14. First, subtract 5 from both sides: 3x + 5 - 5 < 14 - 5 → 3x < 9. Now divide by 3 (positive, so no flip): x < 3. To check, pick a number less than 3, say x=2: 32 +5=6+5=11<14, yes. Now x=4: 12+5=17>14, no. Good!\n\nWhat about negatives? Try -2x + 4 > 10. Subtract 4: -2x > 6. Now divide by -2, and flip the sign: x < 6 / -2, wait, 6/-2=-3, and flip > to <, so x < -3. No: Dividing inequality: When dividing by negative, flip. -2x > 6, divide by -2: x < 3? Let's calculate properly. -2x > 6. Dividing both sides by -2 (negative), so flip > to <: left: x (since -2x/-2=x), right: 6/-2=-3, and flip: x < -3. Check: x=-4: -2(-4)+4=8+4=12>10, yes. x=-2: -2*(-2)+4=4+4=8<10, no. See?\n\nFor inequalities with variables on both sides, like 5x - 3 < 2x + 6, subtract 2x from both: 3x -3 < 6. Add 3: 3x < 9. Divide by 3: x < 3. Same rules.\n\nIf you have absolute values or compounds like -2 < x < 5, that's an 'and' inequality. Solve each part separately. For |x| < 3, it's -3 < x < 3. But for SAT, focus on linear ones.\n\nRemember, if you're a bit slower, draw a number line to visualize. Plot the solution and test points on either side. Practice with easy ones first, and build up. Everyone learns at their own pace!",
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "Solve 3x + 5 < 14 for x.",
+          "answers": ["x < 3", "x > 3", "x < 4", "x > 4"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q2",
+          "question": "What is the solution to -x + 6 ≤ 2?",
+          "answers": ["x ≥ 4", "x ≤ 4", "x ≥ -4", "x ≤ -4"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q3",
+          "question": "Solve 2x - 3 > 7 for x.",
+          "answers": ["x > 5", "x < 5", "x > 4", "x < 4"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q4",
+          "question": "Solve -4x ≥ 12 for x.",
+          "answers": ["x ≤ -3", "x ≥ -3", "x ≤ 3", "x ≥ 3"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q5",
+          "question": "What is the solution to 5 - x < 2?",
+          "answers": ["x > 3", "x < 3", "x > -3", "x < -3"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Systems of Equations",
+      "script": "Great job so far! Now, let's tackle systems of equations. This is when you have two or more equations with the same variables, like x and y, and you need to find values that satisfy all of them at once. It's like solving a puzzle with multiple clues. There are two main methods: substitution and elimination. We'll go through both slowly, with examples, so even if algebra feels tricky, you'll get it.\n\nFirst, substitution: Solve one equation for one variable, then plug it into the other. Example: Equation 1: x + y = 5. Equation 2: x - y = 1. From eq1, solve for y: y = 5 - x. Plug into eq2: x - (5 - x) = 1 → x - 5 + x = 1 → 2x - 5 = 1. Add 5: 2x = 6. Divide: x=3. Now y=5-3=2. Check: 3+2=5, 3-2=1. Yes!\n\nWhy substitution? It's good when one variable is easy to isolate. Another example: 2x + y = 7, and x = 4. Easy—plug x=4 into first: 2*4 + y=7 → 8 + y=7 → y=-1. Done.\n\nNow, elimination: Add or subtract equations to cancel a variable. For the same example: x + y = 5, x - y =1. Add them: (x+x) + (y - y) = 5+1 → 2x =6 → x=3. Then substitute back. If coefficients don't match, multiply first. Say: 2x + 3y = 12, and x - y =1. Multiply second by 2: 2x - 2y =2. Now subtract from first: (2x +3y) - (2x -2y) =12-2 → 5y=10 → y=2. Then x=1 + y=1+2=3.\n\nLet's do a tougher one: 3x - 2y = 7, 5x + y = 11. To eliminate y, multiply second by 2: 10x + 2y =22. Now add to first: 3x -2y +10x +2y=7+22 → 13x=29 → x=29/13. Wait, fractions are okay in SAT sometimes. But for integers, adjust.\n\nTips for strugglers: Label equations 1 and 2. Write steps vertically. If infinite solutions (same line), or no solution (parallel), recognize when equations contradict or are identical. Practice graphing too—intersection point is solution.\n\nRemember, real-world apps: Like budgeting or mixtures. Take breaks if needed, redo examples. You've got this!",
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "Solve the system: x + y = 7, x - y = 1. What is x?",
+          "answers": ["3", "4", "5", "6"],
+          "correctIndex": 1
+        },
+        {
+          "id": "q2",
+          "question": "Solve the system: 2x + y = 8, x + y = 5. What is y?",
+          "answers": ["2", "3", "4", "1"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q3",
+          "question": "Solve the system: 3x - y = 5, x + y = 3. What is x?",
+          "answers": ["2", "1", "3", "4"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q4",
+          "question": "If 2x + 3y = 12 and x - y = 1, what is y?",
+          "answers": ["2", "3", "4", "5"],
+          "correctIndex": 0
+        },
+        {
+          "id": "q5",
+          "question": "Solve the system: x + 2y = 10, x - 2y = 2. What is x?",
+          "answers": ["4", "5", "6", "7"],
+          "correctIndex": 1
+        }
+      ]
+    }
+  ],
+  "preQuiz": [
+    {
+      "id": "q1",
+      "question": "Solve 3x + 6 = 0 for x.",
+      "answers": ["-2", "2", "-3", "3"],
+      "correctIndex": 0
+    }
+  ]
+}
